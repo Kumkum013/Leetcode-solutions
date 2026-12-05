@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/Kumkum013/Leetcode-solutions/tree/master/0844-backspace-string-compare) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Kumkum013/Leetcode-solutions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1768-merge-strings-alternately](https://github.com/Kumkum013/Leetcode-solutions/tree/master/1768-merge-strings-alternately) |
+| [2516-take-k-of-each-character-from-left-and-right](https://github.com/Kumkum013/Leetcode-solutions/tree/master/2516-take-k-of-each-character-from-left-and-right) |
 ## Recursion
 |  |
 | ------- |
@@ -255,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1248-count-number-of-nice-subarrays](https://github.com/Kumkum013/Leetcode-solutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/Kumkum013/Leetcode-solutions/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Kumkum013/Leetcode-solutions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [2516-take-k-of-each-character-from-left-and-right](https://github.com/Kumkum013/Leetcode-solutions/tree/master/2516-take-k-of-each-character-from-left-and-right) |
 | [2831-find-the-longest-equal-subarray](https://github.com/Kumkum013/Leetcode-solutions/tree/master/2831-find-the-longest-equal-subarray) |
 ## Pigeonhole Principle
 |  |
@@ -526,6 +528,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Kumkum013/Leetcode-solutions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Kumkum013/Leetcode-solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Kumkum013/Leetcode-solutions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [2516-take-k-of-each-character-from-left-and-right](https://github.com/Kumkum013/Leetcode-solutions/tree/master/2516-take-k-of-each-character-from-left-and-right) |
 | [2831-find-the-longest-equal-subarray](https://github.com/Kumkum013/Leetcode-solutions/tree/master/2831-find-the-longest-equal-subarray) |
 ## Manacher
 |  |
